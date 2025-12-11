@@ -1,0 +1,45 @@
+.task2-container {
+    text-align: center;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+}
+
+.task2-container h1 {
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+input {
+    padding: 10px 12px;
+    width: 220px;
+    font-size: 1rem;
+    border: 2px solid #999;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #4b91f1;
+}
+
+button {
+    padding: 10px 18px;
+    font-size: 1rem;
+    border: none;
+    background: #4b91f1;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #3676c9;
+}

@@ -1,0 +1,50 @@
+.task5-container {
+  width: 400px;
+  margin: 40px auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.quiz-box, .result-box {
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px #ccc;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.options button {
+  padding: 10px;
+  border: 2px solid #ccc;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.options button:hover {
+  background: #eaeaea;
+}
+
+.selected {
+  background: #d8e8ff;
+  border-color: #4a90e2;
+}
+
+.next-btn {
+  padding: 10px 20px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.next-btn:disabled {
+  background: #9fc3f2;
+}

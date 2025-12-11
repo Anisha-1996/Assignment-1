@@ -1,0 +1,39 @@
+.task3-container {
+    text-align: center;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Before like */
+.unliked {
+    background-color: #ddd;
+    color: #333;
+}
+
+.unliked:hover {
+    background-color: #c4c4c4;
+}
+
+/* After like */
+.liked {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+.liked:hover {
+    background-color: #e04360;
+}
+
+p {
+    margin-top: 12px;
+    font-size: 2rem;
+}
